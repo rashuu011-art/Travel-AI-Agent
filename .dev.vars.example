@@ -1,0 +1,7 @@
+# Copy to .dev.vars and fill locally. Never commit real credentials.
+OPENROUTER_API_KEY=
+MODEL=openrouter/free
+AMARA_PASSWORD=
+BEN_PASSWORD=
+AUTO_FARE_DEMO=on
+DEMO_RULES_ONLY=off
