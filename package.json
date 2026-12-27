@@ -1,0 +1,29 @@
+{
+  "name": "travel-ai-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev -c wrangler.jsonc -c mcp/wrangler.jsonc",
+    "deploy": "wrangler deploy",
+    "test": "node tests/run-tests.mjs",
+    "test:fare-review": "node tests/fare-review-tests.mjs",
+    "test:auto-fare": "node tests/auto-fare-tests.mjs",
+    "test:final": "node tests/final-checks.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test:sdk": "node tests/sdk-stream-tests.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.0.0",
+    "typescript": "^5.7.2",
+    "wrangler": "^4.0.0",
+    "esbuild": "0.28.2"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dependencies": {
+    "@openrouter/agent": "^1.3.2",
+    "zod": "^4.6.7"
+  }
+}
