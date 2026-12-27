@@ -1,0 +1,6 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "travel-hotel-mcp",
+  "main": "../src/hotel-mcp.ts",
+  "compatibility_date": "2026-01-01"
+}

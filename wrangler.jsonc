@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "travel-agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "public"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "travel-agent-db"
+    }
+  ],
+  "services": [
+    {
+      "binding": "HOTEL_MCP",
+      "service": "travel-hotel-mcp"
+    }
+  ]
+}
