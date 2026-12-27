@@ -1,5 +1,9 @@
 # DigitalAPI Travel Agent — One-Page Design (Day 1, written before code)
-
+> This document describes the initial design. The implementation
+> evolved during development to include authenticated sessions,
+> a separate MCP Worker, combined flight and hotel approval totals,
+> and automatic fare revalidation. See ARCHITECTURE.md for the
+> final implemented architecture.
 ## Problem in one sentence
 Customers find flights + one hotel, save a trip, and book it — but prices move,
 money is spent irreversibly, and no customer may ever see another's trip.
